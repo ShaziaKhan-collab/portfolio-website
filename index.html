@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My_Portfolio</title>
+       <link rel="stylesheet" href="style.css">
+   <script src="https://kit.fontawesome.com/12c736679e.js" crossorigin="anonymous"></script>
+   
+</head>
+<body>
+   <div class="container">
+  <header>
+    <p class="logo">SHAZIA</p>
+
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>   
+        <li><a href="#contact">Contact</a></li>     
+      </ul>
+    </nav>
+
+    <a href="#contact"  class="btn-primary">Let's Talk</a> 
+  </header>
+
+  <div id="hero-main" class="hero-main">
+    <div id="hero">
+      <span class="hero-greeting">Hello, I'm</span><br>
+      <span class="hero-name">Shazia Khan</span>
+
+      <h1>Frontend <span class="text-accent">Developer</span></h1>
+
+      <p>
+        I'm a BSIT student passionate about creating clean, responsive,
+        and accessible websites. I'm currently expanding my skills in
+        JavaScript and modern web technologies to become a full-stack developer.
+      </p>
+
+      <div id="hero-btn">
+        <a href="#projects" class="btn-primary">Projects <i class="fa-solid fa-code" style="color: hsl(0, 0%, 100%);"></i></a>
+        <a href="#contact" class="btn-outline">Contact Me <i class="fa-solid fa-envelope" style="color: #004aed;"></i></a> 
+      </div>
+    </div>
+    <div class="hero-image">
+    </div>
+    
+  </div>
+</div>
+
+
+ <section id="about">
+  <span class="section-tag">
+    About Me<i class="fa-solid fa-circle-info" style="color: hsl(194, 71%, 55%);"></i>
+  </span>
+
+  <div class="about-content">
+    <div class="about-image">
+      <img src="image/about-image.png" height="200px" width="200px" alt="Shazia Khan" />
+    </div>
+
+    <div class="about-text">
+      <h2>Passionate About Learning and Building Web Experiences</h2>
+      <p>
+        I'm currently pursuing a Bachelor's degree in Information Technology and 
+        actively building my skills in frontend web development. I enjoy creating 
+        clean, responsive, and accessible websites while continuously learning new 
+        technologies. Every project I build helps me strengthen my problem-solving 
+        abilities and brings me one step closer to my goal of becoming a 
+        full-stack developer.
+      </p>
+      <div class="quote">
+        <h3>"Learning by building is the approach I enjoy the most."</h3>
+      </div>
+      <div class="facts">
+      <h2>Quick Facts</h2>
+
+<span>📍 Pakistan</span>
+<span>🎓 BSIT Student</span>
+<span>💻 Frontend Developer</span>
+<span>🌱 Learning JavaScript</span>
+<span>🎯 Goal:
+Full Stack Developer</span>
+</div>
+    </div>
+  </div>
+  
+</section>
+<section id="skills">
+  <div class="skills-head">
+    <h2>Tech Stack</h2>
+    <h3>Technologies I'm currently using and learning.</h3>
+  </div>
+             <div id="skills-grid" class="skills-grid">
+                <div class="skills-card"><i class="fa-brands fa-html5" style="color: rgb(232, 81, 20); font-size: 100px;"></i><span>HTML5</span></div>
+                <div class="skills-card"><i class="fa-brands fa-css3-alt" style="color: rgb(31, 137, 220); font-size: 100px;"></i><span>CSS3</span></div>
+               <div class="skills-card"><i class="fa-brands fa-github" style="color: rgb(2, 2, 2); font-size: 90px;"></i><span>GitHub</span></div>
+                <div class="skills-card"><i class="fa-brands fa-php" style="color: rgb(103, 103, 184);font-size: 100px;"></i><span>PHP</span></div>
+                 <div class="skills-card"><img src="image/vscode.webp" height="80px" width="80px"> </i><span>VS Code</span></div>
+                  <div class="skills-card"><img src="image/c++.png" height="80px" width="80px"><span>C++</span></div>
+            
+             </div>
+</section>
+<section id="projects" class="projects">
+ <div class="pr-head"> <h2>Featured <span class="accent">Projects</span></h2></div>
+  <div class="projects-grid">
+    <div class="project-card">
+      <img src="image/Login-pg.png"  />
+      <h3>Login-page</h3>
+      <p></p>
+      <div class="links">
+        <a href="live-link">Live Demo</a>
+        <a href="https://github.com/ShaziaKhan-collab/login_page" target="_blank">Code</a>
+      </div>
+    </div>
+    <div class="project-card">
+      <img src="image/portfolio-website.png"  />
+      <h3>Portfolio Website</h3>
+      <p></p>
+      <div class="links">
+        <a href="live-link">Live Demo</a>
+        <a href="https://github.com/ShaziaKhan-collab/portfolio-website" target="_blank">Code</a>
+      </div>
+    
+  </div>
+</section>
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <h3>Have a project in mind or just want to say hi?
+I'd love to hear from you.</h3>
+<div class="contact-method" id="contact-method">
+<form id="contact-form">
+ <h4 class="GIT"> Get In Touch</h4>
+ <div class="inputs">
+  
+  <input type="text" placeholder="First Name" name="txtFName" id="Name">
+ 
+  <input type="text" placeholder="Last Name" name="txtlName" id="LName"><br>
+  <br>
+  <input type="email" placeholder="Enter your Email" name="EMail" >
+  <input type="tel" placeholder="Phone" name="PNumber">
+
+  <textarea rows="6" cols="50" required placeholder="Type your message here"></textarea><br>
+  <input type="submit" value="Send Message" class="btn-primary" >
+  </div>
+</form>
+<div class="contact-Info">
+  <h2>Contact Information</h2>
+<div class="email"><h3>✉️ Email</h3>
+<p>Shaziakhan72@gmail.com</p></div><hr><br>
+<div class="location"><h3>📍Location</h3>
+<p>Pakistan</p></div><hr><br>
+
+<div class="GitHub"><h3>😺 GitHub</h3><a href="https://github.com/ShaziaKhan-collab" target="_blank">View GitHub Profile<i class="fa-solid fa-arrow-up-right-from-square fa-rotate-by" style="color: hsl(228, 76%, 33%); --fa-rotate-angle: 2045146deg;"></i></a></div><hr>
+
+</div>
+</div>
+
+</section>
+  <footer>
+    <h4>© 2026 Shazia Khan</h4>
+    <span>Built with ❤️ using HTML & CSS</span>
+  </footer>      
+</body>
+</html>
